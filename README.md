@@ -1,2 +1,2 @@
 # f1alertspublic
-Public face of f1alerts.com
+Public face of https://www.f1alerts.com
